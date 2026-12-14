@@ -1,0 +1,27 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091" },
+    "id": "player.auto-decor",
+    "name": "Auto Decor",
+    "version": "v1.1.0",
+    "developer": "Player",
+    "description": "Auto decoration for selected blocks with live preview.",
+    "settings": {
+        "fill-object-id": {
+            "type": "int",
+            "name": "Square object ID",
+            "description": "Solid 30x30 colorable square used to draw the decoration.",
+            "default": 211,
+            "min": 1,
+            "max": 5000
+        },
+        "first-color-channel": {
+            "type": "int",
+            "name": "First color channel",
+            "description": "The mod overwrites 52 color channels starting from this one.",
+            "default": 900,
+            "min": 1,
+            "max": 947
+        }
+    }
+}
